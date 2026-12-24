@@ -1,0 +1,454 @@
+[
+ {
+  "id": "monolith-heavy-tee",
+  "name": "Monolith Heavy Tee",
+  "category": "oversized-tee",
+  "price": 1499,
+  "fabric": "jersey",
+  "colors": [
+   "black",
+   "white",
+   "olive",
+   "maroon",
+   "sky"
+  ],
+  "pattern": null,
+  "description": "260 GSM combed cotton, dropped shoulders and a wide ribbed neck."
+ },
+ {
+  "id": "drift-slub-tee",
+  "name": "Drift Slub Tee",
+  "category": "oversized-tee",
+  "price": 1299,
+  "fabric": "slub",
+  "colors": [
+   "beige",
+   "grey",
+   "brown",
+   "navy"
+  ],
+  "pattern": null,
+  "description": "Textured slub cotton with a loose, easy drape."
+ },
+ {
+  "id": "atelier-essential-tee",
+  "name": "Atelier Essential Tee",
+  "category": "regular-tee",
+  "price": 899,
+  "fabric": "jersey",
+  "colors": [
+   "white",
+   "black",
+   "navy",
+   "grey",
+   "maroon"
+  ],
+  "pattern": null,
+  "description": "A clean everyday crew neck in 190 GSM cotton."
+ },
+ {
+  "id": "meridian-pima-tee",
+  "name": "Meridian Pima Tee",
+  "category": "regular-tee",
+  "price": 1099,
+  "fabric": "jersey",
+  "colors": [
+   "sky",
+   "beige",
+   "olive",
+   "black"
+  ],
+  "pattern": null,
+  "description": "Smooth long-staple cotton, cut close but not tight."
+ },
+ {
+  "id": "plinth-boxy-tee",
+  "name": "Plinth Boxy Tee",
+  "category": "boxy-tee",
+  "price": 1399,
+  "fabric": "jersey",
+  "colors": [
+   "grey",
+   "black",
+   "white",
+   "brown"
+  ],
+  "pattern": null,
+  "description": "Cropped length, square body and a structured hand feel."
+ },
+ {
+  "id": "studio-block-tee",
+  "name": "Studio Block Tee",
+  "category": "boxy-tee",
+  "price": 1349,
+  "fabric": "slub",
+  "colors": [
+   "olive",
+   "beige",
+   "maroon",
+   "navy"
+  ],
+  "pattern": null,
+  "description": "Short and wide, made to sit on the waistband."
+ },
+ {
+  "id": "harbour-henley",
+  "name": "Harbour Henley",
+  "category": "henley-tee",
+  "price": 1599,
+  "fabric": "slub",
+  "colors": [
+   "maroon",
+   "navy",
+   "grey",
+   "white"
+  ],
+  "pattern": null,
+  "description": "Long sleeves and a four-button placket."
+ },
+ {
+  "id": "ridge-henley",
+  "name": "Ridge Henley",
+  "category": "henley-tee",
+  "price": 1699,
+  "fabric": "jersey",
+  "colors": [
+   "olive",
+   "black",
+   "brown",
+   "beige"
+  ],
+  "pattern": null,
+  "description": "Midweight jersey with contrast-ready horn-tone buttons."
+ },
+ {
+  "id": "sovereign-sateen-shirt",
+  "name": "Sovereign Sateen Shirt",
+  "category": "premium-shirt",
+  "price": 2999,
+  "fabric": "poplin",
+  "colors": [
+   "black",
+   "white",
+   "maroon",
+   "navy"
+  ],
+  "pattern": null,
+  "description": "Sateen-finish cotton with a soft, low lustre."
+ },
+ {
+  "id": "riviera-oxford",
+  "name": "Riviera Oxford",
+  "category": "premium-shirt",
+  "price": 2499,
+  "fabric": "oxford",
+  "colors": [
+   "sky",
+   "white",
+   "beige",
+   "olive"
+  ],
+  "pattern": null,
+  "description": "Basket-weave oxford that softens with every wash."
+ },
+ {
+  "id": "boardroom-poplin",
+  "name": "Boardroom Poplin",
+  "category": "formal-shirt",
+  "price": 1999,
+  "fabric": "poplin",
+  "colors": [
+   "white",
+   "sky",
+   "grey",
+   "black"
+  ],
+  "pattern": null,
+  "description": "Crisp poplin, tailored waist and a point collar."
+ },
+ {
+  "id": "pinstripe-counsel",
+  "name": "Pinstripe Counsel",
+  "category": "formal-shirt",
+  "price": 2199,
+  "fabric": "poplin",
+  "colors": [
+   "navy",
+   "white",
+   "grey",
+   "maroon"
+  ],
+  "pattern": "stripe",
+  "description": "A fine vertical stripe for sharp, long lines."
+ },
+ {
+  "id": "weekender-check",
+  "name": "Weekender Check",
+  "category": "casual-shirt",
+  "price": 1799,
+  "fabric": "oxford",
+  "colors": [
+   "brown",
+   "olive",
+   "navy",
+   "maroon"
+  ],
+  "pattern": "check",
+  "description": "Short sleeves, button-down collar and a chest pocket."
+ },
+ {
+  "id": "coastline-camp-shirt",
+  "name": "Coastline Camp Shirt",
+  "category": "casual-shirt",
+  "price": 1699,
+  "fabric": "slub",
+  "colors": [
+   "sky",
+   "beige",
+   "white",
+   "black"
+  ],
+  "pattern": null,
+  "description": "An airy warm-weather shirt with a relaxed fit."
+ },
+ {
+  "id": "atrium-overshirt",
+  "name": "Atrium Overshirt",
+  "category": "oversized-shirt",
+  "price": 2399,
+  "fabric": "twill",
+  "colors": [
+   "beige",
+   "black",
+   "olive",
+   "grey"
+  ],
+  "pattern": null,
+  "description": "Heavy twill that layers like a light jacket."
+ },
+ {
+  "id": "loft-stripe-shirt",
+  "name": "Loft Stripe Shirt",
+  "category": "oversized-shirt",
+  "price": 2199,
+  "fabric": "poplin",
+  "colors": [
+   "white",
+   "sky",
+   "black",
+   "brown"
+  ],
+  "pattern": "stripe",
+  "description": "Long, loose and striped. Wear it open or closed."
+ },
+ {
+  "id": "foundry-baggy-denim",
+  "name": "Foundry Baggy Denim",
+  "category": "baggy-jeans",
+  "price": 2799,
+  "fabric": "denim",
+  "colors": [
+   "navy",
+   "sky",
+   "black",
+   "grey"
+  ],
+  "pattern": null,
+  "description": "Roomy through the leg with a stacked hem."
+ },
+ {
+  "id": "skatehall-baggy",
+  "name": "Skatehall Baggy",
+  "category": "baggy-jeans",
+  "price": 2599,
+  "fabric": "denim",
+  "colors": [
+   "grey",
+   "black",
+   "beige",
+   "sky"
+  ],
+  "pattern": null,
+  "description": "A low, relaxed seat and plenty of movement."
+ },
+ {
+  "id": "boulevard-wide-leg",
+  "name": "Boulevard Wide Leg",
+  "category": "wide-jeans",
+  "price": 2899,
+  "fabric": "denim",
+  "colors": [
+   "sky",
+   "navy",
+   "white",
+   "black"
+  ],
+  "pattern": null,
+  "description": "A high waist opening into a sweeping hem."
+ },
+ {
+  "id": "gallery-wide-denim",
+  "name": "Gallery Wide Denim",
+  "category": "wide-jeans",
+  "price": 2999,
+  "fabric": "denim",
+  "colors": [
+   "beige",
+   "white",
+   "brown",
+   "grey"
+  ],
+  "pattern": null,
+  "description": "Undyed-look denim with a fluid wide leg."
+ },
+ {
+  "id": "original-straight-01",
+  "name": "Original Straight 01",
+  "category": "straight-jeans",
+  "price": 2299,
+  "fabric": "denim",
+  "colors": [
+   "navy",
+   "black",
+   "sky",
+   "grey"
+  ],
+  "pattern": null,
+  "description": "The classic five-pocket, straight from hip to hem."
+ },
+ {
+  "id": "archive-straight",
+  "name": "Archive Straight",
+  "category": "straight-jeans",
+  "price": 2499,
+  "fabric": "denim",
+  "colors": [
+   "black",
+   "brown",
+   "olive",
+   "navy"
+  ],
+  "pattern": null,
+  "description": "Rigid-feel denim that breaks in to you."
+ },
+ {
+  "id": "regent-creased-pant",
+  "name": "Regent Creased Pant",
+  "category": "formal-pants",
+  "price": 2199,
+  "fabric": "twill",
+  "colors": [
+   "black",
+   "navy",
+   "grey",
+   "beige"
+  ],
+  "pattern": null,
+  "description": "Pressed creases and a tapered, polished line."
+ },
+ {
+  "id": "chamber-slim-pant",
+  "name": "Chamber Slim Pant",
+  "category": "formal-pants",
+  "price": 1999,
+  "fabric": "twill",
+  "colors": [
+   "grey",
+   "black",
+   "brown",
+   "navy"
+  ],
+  "pattern": null,
+  "description": "Stretch suiting twill for long days."
+ },
+ {
+  "id": "expedition-cargo",
+  "name": "Expedition Cargo",
+  "category": "cargo-pants",
+  "price": 2499,
+  "fabric": "twill",
+  "colors": [
+   "olive",
+   "black",
+   "beige",
+   "brown"
+  ],
+  "pattern": null,
+  "description": "Bellows pockets and a ribbed cuff."
+ },
+ {
+  "id": "transit-cargo",
+  "name": "Transit Cargo",
+  "category": "cargo-pants",
+  "price": 2399,
+  "fabric": "twill",
+  "colors": [
+   "black",
+   "grey",
+   "navy",
+   "olive"
+  ],
+  "pattern": null,
+  "description": "Utility pockets on a clean, modern block."
+ },
+ {
+  "id": "sartorial-pleat-trouser",
+  "name": "Sartorial Pleat Trouser",
+  "category": "trousers",
+  "price": 2599,
+  "fabric": "twill",
+  "colors": [
+   "beige",
+   "brown",
+   "black",
+   "olive"
+  ],
+  "pattern": null,
+  "description": "A generous thigh with a sharp front crease."
+ },
+ {
+  "id": "metro-trouser",
+  "name": "Metro Trouser",
+  "category": "trousers",
+  "price": 2099,
+  "fabric": "oxford",
+  "colors": [
+   "navy",
+   "grey",
+   "white",
+   "maroon"
+  ],
+  "pattern": null,
+  "description": "Textured weave that works with shirts or tees."
+ },
+ {
+  "id": "signature-knit-jogger",
+  "name": "Signature Knit Jogger",
+  "category": "premium-bottomwear",
+  "price": 2299,
+  "fabric": "jersey",
+  "colors": [
+   "black",
+   "grey",
+   "navy",
+   "maroon"
+  ],
+  "pattern": null,
+  "description": "Dense double knit with a tailored taper."
+ },
+ {
+  "id": "heritage-lounge-pant",
+  "name": "Heritage Lounge Pant",
+  "category": "premium-bottomwear",
+  "price": 2199,
+  "fabric": "slub",
+  "colors": [
+   "brown",
+   "beige",
+   "white",
+   "olive"
+  ],
+  "pattern": null,
+  "description": "Soft brushed cotton with cuffed ankles."
+ }
+]
