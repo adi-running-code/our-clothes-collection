@@ -1,1 +1,6 @@
-export default { env: { NEXT_PUBLIC_BASE: "/" } };
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: "export",
+};
+
+export default nextConfig;
